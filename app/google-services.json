@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "539156647515",
+    "project_id": "nexus-4bc52",
+    "storage_bucket": "nexus-4bc52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539156647515:android:fd5f74a16b24377ab2b97e",
+        "android_client_info": {
+          "package_name": "com.example.nexus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "539156647515-leclac1muuc9b3rnkqmaa46kud3qfsgj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nexus",
+            "certificate_hash": "604d7ca67b7e9785cea9815268a4c5dab001199b"
+          }
+        },
+        {
+          "client_id": "539156647515-csfqee41palnv4h2hlb15r73128oma7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwxHOCS3M95v-vJ_wbRhvve97WUJNKIYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "539156647515-csfqee41palnv4h2hlb15r73128oma7v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
